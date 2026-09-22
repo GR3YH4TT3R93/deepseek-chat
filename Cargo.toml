@@ -1,0 +1,16 @@
+[package]
+name = "deepseek-chat"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dirs = "7.0.0"
+tao = "0.37.0"
+wry = "0.57.0"
+# Encryption + key management
+aes-gcm = "0.11.1"
+rand = "0.10.3"
+hex = "0.4.3"
+keyring-core  =  "1.0.0"
+keyring = { version = "4.2.0", features = ["dbus-secret-service-keyring-store" ] }
+dbus-secret-service-keyring-store = { version = "1.0.1", features = ["crypto-rust"] }
